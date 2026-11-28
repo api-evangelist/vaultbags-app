@@ -1,4 +1,4 @@
-# vaultbags-app
+# VaultBags
 
 <!-- API-EVANGELIST-PROVENANCE:BEGIN -->
 > ### About this repository
@@ -64,5 +64,117 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-vaultbags-app is a company surfaced via the API Evangelist harvest backlog (source: mcp-registry) and added to the network as a stub for full-pipeline profiling.
-- https://vaultbags.app/
+VaultBags is a treasury‑backed token protocol that enables creators and agents to mint NFTs backed by real‑world assets such as gold, stocks, and US Treasuries. Users can claim, swap, lock, and manage tokenized assets through an autonomous protocol funded by trading fees, with transparent proof of reserves and community‑driven governance.
+
+**Areas:** Company · Treasury · Token · NFT · Finance
+
+## VaultBags on APIs.io
+
+Everything profiled for VaultBags is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/vaultbags-app/](https://apis.io/providers/vaultbags-app/)** — or go straight to one of the APIs or properties below.
+
+### APIs (2)
+
+- [VaultBags Agent API](https://apis.io/apis/vaultbags-app/vaultbags-app-agent-api/) — The Agent API from VaultBags, for agent.
+- [VaultBags .well Known API](https://apis.io/apis/vaultbags-app/vaultbags-app-well-known-api/) — The .well Known API from VaultBags, for .well known.
+
+### Published properties
+
+Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
+
+#### Agentic access (1)
+
+Which operations an agent can call, which act, and which need a human in the loop.
+
+- [VaultBags Agentic Access](https://apis.io/agentic-access/vaultbags-app/vaultbags-app-agentic-access/)
+
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [VaultBags API Rules](https://apis.io/rules/vaultbags-app/vaultbags-app-rules/)
+
+#### Security (2)
+
+Authentication, trust centre, and vulnerability disclosure.
+
+- [VaultBags Domain Security](https://apis.io/security/vaultbags-app/vaultbags-app-domain-security/)
+- [VaultBags Vulnerability Disclosure](https://apis.io/security/vaultbags-app/vaultbags-app-vulnerability-disclosure/)
+
+#### Plans and pricing (1)
+
+Published plans, tiers and prices.
+
+- [VaultBags Plans Pricing](https://apis.io/plans/vaultbags-app/vaultbags-app-plans-pricing/)
+
+## Where to find this API
+
+Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
+
+- [Website](https://vaultbags.app/)
+- [Documentation](https://vaultbags.app/docs)
+- [API reference](https://vaultbags.app/llms.txt)
+- [Pricing](https://vaultbags.app/pricing)
+- [Security](https://vaultbags.app/docs#security)
+- [Terms of service](https://vaultbags.app/terms)
+- [Privacy policy](https://vaultbags.app/privacy)
+- [Status](https://vaultbags.app/status)
+
+## API Evangelist rating
+
+**Kin Score 50.0** — developing · rubric 0.30.0 · scored 2026-11-27
+
+| Facet | Score |
+|---|---|
+| Discoverability | 83.9 |
+| Contract quality | 44.7 |
+| Contract governance | 65.5 |
+| Operational transparency | 23.8 |
+| Developer ergonomics | 37.4 |
+| Access clarity | 48.5 |
+
+**Agent readiness 50.9** — agent-ready (gated down from agent-native)
+
+| Agent-readiness dimension | Result |
+|---|---|
+| Spec Presence | yes |
+| Agentic Access | unknown |
+| Reversibility Documented | — |
+| MCP Server | documented (partial credit) |
+| Auth Clarity | served (partial credit) |
+| Idempotency | — |
+| Error Semantics | derived (partial credit) |
+| OpenAPI Examples | — |
+| Rate Limit Signal | — |
+| Event Surface Described | — |
+| Agent Skills | unknown |
+| Well Known Catalog | — |
+| Consent Identity | — |
+| Agent Card | conformant |
+| Dry Run Mode | — |
+| Delegated Identity | served (partial credit) |
+| Protected Resource Metadata | verified |
+| Dynamic Client Registration | yes |
+| Agentic Commerce | — |
+| Pagination Ratio | na |
+| Operation Distinctiveness | distinct |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
+
+**Regulatory alignment 30.4** — Horizontal (data, software, accessibility, platform)
+
+The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/vaultbags-app/](https://apis.io/providers/vaultbags-app/).
+
+## How this profile is made
+
+API Evangelist profiles a company's public API surface the way a developer would find it: the website, developer portal and documentation, the specifications it publishes, its public repositories, and its pricing, status and changelog pages. From that it derives the properties above — contracts split per API, workflows, schemas, collections, governance rules, plans and rate limits — and scores them against the published [Kin Score rubric](https://github.com/api-evangelist/kin-score).
+
+The artifacts are published on [APIs.io](https://apis.io), not in this repository. This repository is the public record for VaultBags: the place to say something is wrong, missing or out of date, and to ask for a re-score or a removal.
+
+## Open an issue
+
+- **Something about this listing** — a wrong description, a missing API, a stale artifact or a question about the rating: [open an issue on this repository](https://github.com/api-evangelist/vaultbags-app/issues/new).
+- **A new API, or one that is not in the catalog yet** — [submit it on APIs.io](https://apis.io/add/).
+- **Anything else** — [the APIs.io inbox](https://github.com/api-search/inbox/issues/new) or [info@apievangelist.com](mailto:info@apievangelist.com).
